@@ -72,9 +72,9 @@ import Data.Text qualified as Text
 import GHC.Generics hiding (prec)
 import Graphics.Color.Model as M hiding (LCH)
 import Graphics.Color.Space qualified as S
-import Harpie.Fixed (Array, array, (!))
-import Harpie.Fixed qualified as F
-import Harpie.Shape (KnownNats)
+import NumHask.Array.Fixed (Array, array, (!))
+import NumHask.Array.Fixed qualified as F
+import NumHask.Array.Shape (KnownNats)
 import Optics.Core
 import System.Random
 import System.Random.Stateful

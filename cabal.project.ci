@@ -18,7 +18,7 @@ source-repository-package
 
 source-repository-package
   type: git
-  location: https://github.com/tonyday567/harpie.git
+  location: https://github.com/tonyday567/numhask-array.git
   tag: main
 
 source-repository-package

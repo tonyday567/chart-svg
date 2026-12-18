@@ -39,7 +39,7 @@
 0.7
 ===
 
-- switch to harpie
+- switch to numhask-array
 
 0.6.1
 ===
